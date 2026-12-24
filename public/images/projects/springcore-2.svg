@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Springcore Africa placeholder screenshot">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#ffffff" stroke-opacity="0.03"/>
+    </pattern>
+    <radialGradient id="glow" cx="70%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#0a0b0e"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  
+  <rect x="48" y="40" width="1104" height="60" rx="14" fill="#0e1014" stroke="#1a1d24"/>
+  <circle cx="82" cy="70" r="6" fill="#1a1d24"/>
+  <circle cx="104" cy="70" r="6" fill="#1a1d24"/>
+  <circle cx="126" cy="70" r="6" fill="#1a1d24"/>
+  <rect x="160" y="56" width="520" height="28" rx="14" fill="#121419"/>
+  <text x="176" y="75" font-family="'Space Grotesk','Inter',sans-serif" font-size="14" fill="#565d6b">springcore.example.com/responsive</text>
+  <rect x="1040" y="54" width="90" height="32" rx="16" fill="#fbbf24" fill-opacity="0.18"/>
+  <text x="1063" y="75" font-family="'Space Grotesk','Inter',sans-serif" font-size="13" fill="#fcd34d">Live</text>
+  <text x="48" y="164" font-family="'Space Grotesk','Inter',sans-serif" font-size="34" font-weight="600" fill="#e6e9ef">Springcore Africa</text>
+  <text x="48" y="196" font-family="'Space Grotesk','Inter',sans-serif" font-size="16" fill="#565d6b">Responsive layouts verified at 320 · 768 · 1024 · 1440px</text>
+  
+    <rect x="60" y="170" width="250" height="500" rx="30" fill="#0e1014" stroke="#1a1d24" stroke-width="2"/>
+    <rect x="155" y="192" width="60" height="8" rx="4" fill="#1a1d24"/>
+    <rect x="84" y="226" width="202" height="120" rx="16" fill="#121419"/>
+    <rect x="104" y="250" width="90" height="10" rx="5" fill="#1a1d24"/>
+    <text x="104" y="312" font-family="'Space Grotesk','Inter',sans-serif" font-size="28" font-weight="600" fill="#e6e9ef">&lt;1s</text>
+    <rect x="84" y="366" width="202" height="52" rx="14" fill="#121419"/>
+           <circle cx="108" cy="392" r="9" fill="#fbbf24"/>
+           <rect x="130" y="384" width="120" height="8" rx="4" fill="#1a1d24"/>
+           <rect x="130" y="402" width="76" height="6" rx="3" fill="#1a1d24" fill-opacity="0.7"/><rect x="84" y="432" width="202" height="52" rx="14" fill="#121419"/>
+           <circle cx="108" cy="458" r="9" fill="#1a1d24"/>
+           <rect x="130" y="450" width="102" height="8" rx="4" fill="#1a1d24"/>
+           <rect x="130" y="468" width="76" height="6" rx="3" fill="#1a1d24" fill-opacity="0.7"/><rect x="84" y="498" width="202" height="52" rx="14" fill="#121419"/>
+           <circle cx="108" cy="524" r="9" fill="#1a1d24"/>
+           <rect x="130" y="516" width="84" height="8" rx="4" fill="#1a1d24"/>
+           <rect x="130" y="534" width="76" height="6" rx="3" fill="#1a1d24" fill-opacity="0.7"/>
+    <rect x="84" y="590" width="202" height="44" rx="22" fill="#fbbf24" fill-opacity="0.9"/>
+  
+    <rect x="338" y="170" width="250" height="500" rx="30" fill="#0e1014" stroke="#1a1d24" stroke-width="2"/>
+    <rect x="433" y="192" width="60" height="8" rx="4" fill="#1a1d24"/>
+    <rect x="362" y="226" width="202" height="120" rx="16" fill="#121419"/>
+    <rect x="382" y="250" width="90" height="10" rx="5" fill="#1a1d24"/>
+    <text x="382" y="312" font-family="'Space Grotesk','Inter',sans-serif" font-size="28" font-weight="600" fill="#fcd34d">+30%</text>
+    <rect x="362" y="366" width="202" height="52" rx="14" fill="#121419"/>
+           <circle cx="386" cy="392" r="9" fill="#fbbf24"/>
+           <rect x="408" y="384" width="120" height="8" rx="4" fill="#1a1d24"/>
+           <rect x="408" y="402" width="76" height="6" rx="3" fill="#1a1d24" fill-opacity="0.7"/><rect x="362" y="432" width="202" height="52" rx="14" fill="#121419"/>
+           <circle cx="386" cy="458" r="9" fill="#1a1d24"/>
+           <rect x="408" y="450" width="102" height="8" rx="4" fill="#1a1d24"/>
+           <rect x="408" y="468" width="76" height="6" rx="3" fill="#1a1d24" fill-opacity="0.7"/><rect x="362" y="498" width="202" height="52" rx="14" fill="#121419"/>
+           <circle cx="386" cy="524" r="9" fill="#1a1d24"/>
+           <rect x="408" y="516" width="84" height="8" rx="4" fill="#1a1d24"/>
+           <rect x="408" y="534" width="76" height="6" rx="3" fill="#1a1d24" fill-opacity="0.7"/>
+    <rect x="362" y="590" width="202" height="44" rx="22" fill="#fbbf24" fill-opacity="0.9"/>
+  <rect x="628" y="170" width="524" height="500" rx="24" fill="#0e1014" stroke="#1a1d24"/>
+  <rect x="656" y="202" width="220" height="14" rx="7" fill="#1a1d24"/>
+  <rect x="656" y="234" width="330" height="10" rx="5" fill="#1a1d24" fill-opacity="0.7"/>
+  <rect x="656" y="258" width="280" height="10" rx="5" fill="#1a1d24" fill-opacity="0.5"/>
+  <rect x="656" y="304" width="468" height="180" rx="18" fill="#121419"/>
+  <path d="M684 452 L684 388 L746 334 L808 366 L870 300 L932 348 L994 312 L1056 360 L1118 284" fill="none" stroke="#fcd34d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="656" y="512" width="220" height="130" rx="18" fill="#121419"/>
+  <rect x="896" y="512" width="228" height="130" rx="18" fill="#121419"/>
+  <circle cx="766" cy="577" r="42" fill="none" stroke="#1a1d24" stroke-width="12"/>
+  <path d="M766 535 a42 42 0 0 1 36 63" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round"/>
+  <rect x="926" y="546" width="120" height="12" rx="6" fill="#1a1d24"/>
+  <rect x="926" y="576" width="160" height="12" rx="6" fill="#1a1d24"/>
+  <rect x="926" y="606" width="90" height="12" rx="6" fill="#1a1d24"/>
+  
+    <rect x="60" y="612" width="120" height="36" rx="18" fill="#0e1014" stroke="#1a1d24"/>
+    <text x="82" y="635" font-family="'Space Grotesk','Inter',sans-serif" font-size="14" fill="#9aa3b2">React</text>
+    <rect x="192" y="612" width="120" height="36" rx="18" fill="#0e1014" stroke="#1a1d24"/>
+    <text x="214" y="635" font-family="'Space Grotesk','Inter',sans-serif" font-size="14" fill="#9aa3b2">TypeScript</text>
+    <rect x="324" y="612" width="120" height="36" rx="18" fill="#0e1014" stroke="#1a1d24"/>
+    <text x="346" y="635" font-family="'Space Grotesk','Inter',sans-serif" font-size="14" fill="#9aa3b2">Tailwind</text>
+  
+  <text x="48" y="726" font-family="'Space Grotesk','Inter',sans-serif" font-size="13" fill="#565d6b">Responsive detail view</text>
+  <text x="1152" y="726" text-anchor="end" font-family="'Space Grotesk','Inter',sans-serif" font-size="13" fill="#565d6b">placeholder</text></svg>
