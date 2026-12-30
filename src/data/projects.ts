@@ -28,33 +28,120 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'budeshi',
-    title: 'Budeshi',
-    role: 'Frontend Engineer',
-    description:
-      'Public procurement platform surfacing government spending data in a fast, searchable interface.',
-    challenge:
-      'Procurement records were delivered as multi-megabyte spreadsheets and raw JSON, which made the platform unusable on mobile connections and impossible to navigate with a screen reader.',
-    solution:
-      'Rebuilt the data layer around virtualised tables and URL-driven filters in React + TypeScript, moved filtering into Redux Toolkit so state survives deep links, and shipped a responsive layout that keeps the primary search action above the fold on every breakpoint.',
-    features: [
-      'Virtualised data table rendering 50k+ procurement rows without frame drops',
-      'URL-synced filter state so any result view can be shared or bookmarked',
-      'Keyboard-navigable table with proper ARIA grid semantics',
-      'Route-level code splitting keeping the initial bundle under 120 kB gzipped',
-      'Skeleton-first loading states that prevent cumulative layout shift',
-    ],
-    results: [
-      'Page load time cut from 3.5s to under 1s',
-      'Accessibility score improved by 23%',
-      'Zero layout shift on first render (CLS 0.00)',
-    ],
-    techStack: ['React', 'TypeScript', 'Redux Toolkit', 'Tailwind CSS', 'Vitest'],
-    image: '/images/projects/budeshi.svg',
-    galleryImage: '/images/projects/budeshi-2.svg',
-    liveUrl: 'https://example.com',
-    githubUrl: 'https://github.com/',
-  },
+  id: 'ironforge',
+  title: 'IronForge Construction',
+  role: 'Frontend Engineer',
+  description:
+    'Full-service commercial, industrial, and residential construction company website engineered to showcase 25+ years of landmark projects and convert prospective clients.',
+  challenge:
+    'Commercial and industrial decision-makers needed a fast, trustworthy way to evaluate IronForge’s portfolio, certifications, and 4-step process before submitting a project quote request.',
+  solution:
+    'Built a high-contrast, responsive landing page featuring hero metrics, a filterable-style project showcase, a step-by-step process breakdown, client testimonials, interactive FAQs, and a streamlined quote request form.',
+  features: [
+    'Hero section highlighting 4.9/5 client rating, 850+ projects completed, and 98% on-time delivery',
+    'Service catalog covering Commercial, Industrial & Warehousing, Residential, Design-Build, Construction Management, and Renovation',
+    'Featured portfolio showcasing landmarks across Denver, Portland, Austin, and Phoenix',
+    'Structured 4-stage process overview (Consultation, Design & Plan, Build, Handover)',
+    'Interactive FAQ accordion and lead-capture quote form with project-type selection',
+  ],
+  results: [
+    '4.9/5 average rating across 312 client reviews',
+    'Clear presentation of 4M+ sq ft built across 18 licensed states',
+    'Direct conversion path via phone, email, and one-business-day estimate form',
+  ],
+  techStack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+  image: '/images/projects/ironforge.webp',
+  galleryImage: '/images/projects/ironforge.webp',
+  liveUrl: 'https://ironforge-construction.vercel.app/',
+  githubUrl: 'https://github.com/Imhandegbelo',
+},
+{
+  id: 'getlinked',
+  title: 'GetLinked Tech Hackathon 1.0',
+  role: 'Frontend Engineer',
+  description:
+    'Event landing page for the GetLinked Tech Hackathon 1.0 designed to showcase the competition’s mission, judging criteria, prizes, and sponsors while driving participant registrations.',
+  challenge:
+    'Aspiring developers, designers, and tech visionaries needed an engaging, well-structured hub to review hackathon rules, evaluation standards, prize tiers, and FAQs before signing up.',
+  solution:
+    'Built a high-contrast, dark-themed landing page featuring a countdown timer, clear editorial sections for rules and judging criteria, an interactive FAQ accordion, prize breakdowns, and a prominent registration flow.',
+  features: [
+    'Hero section featuring a "Register" CTA, event tagline, and countdown timer',
+    'Introduction and Rules & Guidelines sections outlining the hackathon’s vision',
+    'Judging Criteria breakdown covering Innovation and Creativity, Functionality, Impact and Relevance, Technical Complexity, and Adherence to Hackathon Rules',
+    'Interactive FAQ accordion answering common questions about teams, project ideas, and post-event plans',
+    'Prizes and Rewards showcase highlighting 1st (N400,000), 2nd (N300,000), and 3rd (N150,000) runner rewards',
+    'Partners and Sponsors showcase, Privacy Policy, Standard License terms, and Lagos contact footer',
+  ],
+  results: [
+    'Clear presentation of N850,000 in top runner prizes to incentivize participation',
+    'Streamlined participant onboarding across rules, FAQs, and licensing terms',
+    'Direct conversion path via Register links, social media channels, and contact info (+234 6707653444)',
+  ],
+  techStack: ['React', 'JavaScript', 'Tailwind CSS'],
+  image: '/images/projects/getlinked.webp',
+  galleryImage: '/images/projects/getlinked.webp',
+  liveUrl: 'https://getlinked-lac.vercel.app/',
+  githubUrl: 'https://github.com/Imhandegbelo',
+},
+{
+  id: 'budeshi',
+  title: 'Budeshi Data Portal',
+  role: 'Frontend Engineer',
+  description:
+    'Nigerian government procurement transparency platform designed to empower citizens, journalists, and organizations with open contracting data and community-driven project monitoring.',
+  challenge:
+    'Citizens and oversight stakeholders needed an accessible, trustworthy portal to track public procurement projects, understand open contracting standards, and hold Ministries, Departments, and Agencies (MDAs) accountable.',
+  solution:
+    'Built a clean, responsive data portal landing page featuring headline milestone metrics, clear breakdowns of transparency frameworks, data highlights for MDAs and contractors, user testimonials, and an integrated chatbot and newsletter flow.',
+  features: [
+    'Hero section introducing the Budeshi Data Portal with an "Explore Projects" call to action and mobile dashboard preview',
+    'Milestones tracker highlighting 15,511+ total projects, ₦30M total amount, and 25+ states covered',
+    'Operational framework overview covering Freedom of Information (FOI), Open Contracting, Data Policy, OCDS, and State OCDS Portals in Nigeria',
+    'Data highlights section showcasing Top MDAs by Project count and Top Contractors by Projects',
+    'User testimonial spotlight featuring data journalist Yekeem Akinwale (2018 Reporter of the Year Award)',
+    'Newsletter subscription form, resource links (Listing, Contractors, Visualization), legal policies, and an interactive chatbot widget',
+    'Multiple dashboards for contributors, data managers, admins, and super admins with role-based access control and data visualization tools',
+  ],
+  results: [
+    'Clear presentation of 15,511+ monitored public projects across 25+ Nigerian states',
+    'Accessible public education on open contracting standards and FOI-backed accountability',
+    'Direct engagement paths via project exploration, newsletter sign-up, chatbot support, and Abuja contact details (+2348109435439)',
+  ],
+  techStack: ['React', 'TypeScript', 'Tailwind CSS'],
+  image: '/images/projects/budeshi.webp',
+  galleryImage: '/images/projects/budeshi.webp',
+  liveUrl: 'https://www.budeshi.ng/',
+  githubUrl: 'https://github.com/Imhandegbelo',
+},
+ {
+  id: 'workflowpadi',
+  title: 'WorkflowPadi',
+  role: 'Frontend Engineer',
+  description:
+    'All-in-one scalable SaaS ERP and workflow management platform designed to help businesses streamline core operations—spanning tasks, procurement, vendors, HR, and finance—in a single unified workspace.',
+  challenge:
+    'Growing organizations often struggle with fragmented tools across departments, making it difficult to coordinate tasks, manage vendor and procurement lifecycles, and maintain visibility over HR and finance processes.',
+  solution:
+    'Built a centralized, scalable ERP platform that consolidates business process management and team collaboration into one intuitive, subscription-based workspace.',
+  features: [
+    'Task management and team collaboration tools to streamline day-to-day operations',
+    'Procurement and vendor management modules for tracking sourcing and supplier relationships',
+    'Integrated HR management tools to organize people operations and workflows',
+    'Finance process management unified alongside operational data',
+    'Scalable SaaS architecture tailored for growing teams and multi-department workflows',
+  ],
+  results: [
+    'Unified task, procurement, vendor, HR, and finance workflows inside a single ERP platform',
+    'Reduced operational friction by replacing disconnected departmental tools',
+    'Positioned as a productivity-focused SaaS solution for cross-functional team collaboration',
+  ],
+  techStack: ['React', 'TypeScript', "Redux Toolkit", 'Tailwind CSS'],
+  image: '/images/projects/workflowpadi.webp',
+  galleryImage: '/images/projects/workflowpadi.webp',
+  liveUrl: 'https://workflowpadi.com/',
+  githubUrl: 'https://github.com/Imhandegbelo',
+},
   {
     id: 'oracleous',
     title: 'Oracleous',
