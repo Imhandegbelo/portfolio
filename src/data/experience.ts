@@ -17,6 +17,20 @@ export type ExperienceItem = {
 }
 
 export const experience: ExperienceItem[] = [
+   {
+    id: 'budeshi',
+    role: 'Web Developer',
+    company: 'Budeshi',
+    period: '2025 — 2025',
+    location: 'On-site',
+    summary:
+      'Frontend delivery for a public procurement transparency platform.',
+    highlights: [
+      'Rebuilt the procurement data tables for keyboard and screen-reader access, improving accessibility scores by 23%',
+      'Reduced initial page load from 3.5s to under 1s on throttled connections',
+    ],
+    tech: ['React', 'Redux Toolkit', 'TypeScript', 'Tailwind CSS'],
+  },
   {
     id: 'smarthive',
     role: 'Frontend Engineer',
@@ -58,19 +72,5 @@ export const experience: ExperienceItem[] = [
       'Introduced Vitest and Cypress coverage around critical reporting flows',
     ],
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Cypress'],
-  },
-  {
-    id: 'budeshi',
-    role: 'Web Developer',
-    company: 'Budeshi',
-    period: '2021 — 2022',
-    location: 'On-site',
-    summary:
-      'Frontend delivery for a public procurement transparency platform.',
-    highlights: [
-      'Rebuilt the procurement data tables for keyboard and screen-reader access, improving accessibility scores by 23%',
-      'Reduced initial page load from 3.5s to under 1s on throttled connections',
-    ],
-    tech: ['React', 'Redux Toolkit', 'Tailwind CSS'],
   },
 ]
